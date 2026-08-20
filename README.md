@@ -76,4 +76,4 @@ Opened README.md.
 Saved
 preview
 441 words / 82 lines / 3047 chars
-C:\Users\YB\Downloads\SAP-MM-Retail-Procurement-Implementation-GitHub (1)\SAP-MM-Retail-P
+C:\Users\YB\Downloads\SAP-MM-Retail-Procurement-Implementation-GitHub\SAP-MM-Retail-P
